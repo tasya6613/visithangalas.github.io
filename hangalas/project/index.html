@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Visit Hangalas | Туристический портал по Хангаласскому улусу</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <!-- Leaflet CSS и JS (бесплатная библиотека карт) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+
+    <!-- ШАПКА С НАВИГАЦИЕЙ -->
+    <header class="header">
+        <!-- Переключатель языков -->
+<div class="lang-switcher">
+    <button class="lang-btn active" data-lang="ru">🇷🇺 RU</button>
+    <button class="lang-btn" data-lang="en">🇬🇧 EN</button>
+    <button class="lang-btn" data-lang="sah">🏹 САХА</button>
+</div>
+        <div class="navbar">
+            <div class="logo">
+                <h1>VISIT HANGALAS</h1>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><button class="nav-btn active" data-page="home">Главная</button></li>
+                <li><button class="nav-btn" data-page="district">О районе</button></li>
+                <li><button class="nav-btn" data-page="attractions">Достопримечательности</button></li>
+                <li><button class="nav-btn" data-page="tours">Турбазы</button></li>
+                <li><button class="nav-btn" data-page="stay">Где остановиться</button></li>
+                <li><button class="nav-btn" data-page="eat">Где поесть</button></li>
+                <li><button class="nav-btn" data-page="see">Что посмотреть</button></li>
+                <li><button class="nav-btn" data-page="map">Карта</button></li>
+                <li><button class="nav-btn" data-page="contacts">Контакты</button></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ (динамически меняется) -->
+    <main id="main-content" class="main-content">
+        <!-- Контент будет подставляться через JavaScript -->
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Visit Hangalas | Туристический портал по Хангаласскому улусу</p>
+    </footer>
+<script src="translations.js"></script>
+<script src="script.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
